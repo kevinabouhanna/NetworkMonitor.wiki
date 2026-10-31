@@ -2,19 +2,19 @@
 
 **Using NetworkMonitor**
 
-- [Installing](Installing)
+- [Installing, updating and removing](Installing)
 - [Features](Features)
 - [Connections](Connections)
 - [Usage History](Usage-History)
-- [Speed Test](Speed-Test)
-- [Hotspot Mode](Hotspot-Mode)
-- [Accuracy and Battery](Accuracy-and-Battery)
+- [Speed test](Speed-Test)
+- [Hotspot mode](Hotspot-Mode)
+- [Accuracy and battery](Accuracy-and-Battery)
 - [Privacy](Privacy)
-- [Security Policy](Security-Policy)
+- [Security policy](Security-Policy)
 
 **Working on NetworkMonitor**
 
 - [Architecture](Architecture)
-- [Building Testing and Releasing](Building-Testing-and-Releasing)
+- [Building, testing and releasing](Building-Testing-and-Releasing)
 - [Decisions](Decisions)
-- [Roadmap](Roadmap)
+- [Roadmap and known limits](Roadmap)
