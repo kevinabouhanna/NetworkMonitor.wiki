@@ -1,0 +1,1 @@
+Mirrored from [`docs/`](https://github.com/kevinabouhanna/NetworkMonitor/tree/main/docs) at [`a367553`](https://github.com/kevinabouhanna/NetworkMonitor/commit/a367553a8d2f3822fd4ddfe274e41bdf79a2f319). The repository is the source: change the docs there, in a pull request, and the wiki follows.
