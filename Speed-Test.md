@@ -1,7 +1,7 @@
 # Speed test
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/495f459493c6419e901d2e014cd20a1c2d699645/Resources/README/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/5278a47e30e37551d74088bfb2a9ae72c7b759aa/Resources/README/speed-test.png" width="320"
        alt="The popover after a speed test: 2.09 MB/s down and 3.39 MB/s up over Wi-Fi, using 96.4 MB; ping 62.7 ms, jitter 11.0 ms, ping while downloading 57.4 ms and while uploading 54.6 ms.">
 </p>
 
