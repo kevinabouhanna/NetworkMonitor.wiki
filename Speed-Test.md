@@ -3,7 +3,7 @@
 English · [简体中文](Speed-Test-zh-Hans)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/3d6ca68f2ae89eaadb14f2b0acc3d171cc2dc46b/Resources/README/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/2c5ed3ab9cc516f3b16ea354b71cb29bc9fa85e1/Resources/README/speed-test.png" width="320"
        alt="The popover after a speed test: a dial with the download speed in its centre, 1.00 MB/s down and 2.10 MB/s up over Ethernet, using 60.0 MB; ping 40.7 ms, jitter 0.9 ms, ping while downloading and while uploading 40.6 ms; Back to Apps and Test Again buttons.">
 </p>
 
