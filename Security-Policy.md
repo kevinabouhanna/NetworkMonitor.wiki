@@ -1,5 +1,7 @@
 # Security policy
 
+English · [简体中文](Security-Policy-zh-Hans)
+
 ## Supported versions
 
 Only the [latest release](https://github.com/kevinabouhanna/NetworkMonitor/releases/latest)

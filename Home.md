@@ -2,6 +2,8 @@
 
 [Download](https://github.com/kevinabouhanna/NetworkMonitor/releases/latest/download/NetworkMonitor.dmg) · [Website](https://kevinabouhanna.github.io/NetworkMonitor/) · [Source](https://github.com/kevinabouhanna/NetworkMonitor)
 
+English · [简体中文](Home-zh-Hans)
+
 The [README](https://github.com/kevinabouhanna/NetworkMonitor#readme) is the short version. These pages are the long one: how every
 feature works, and why it was built that way.
 
