@@ -12,7 +12,7 @@ feature works, and why it was built that way.
 | Page | What's in it |
 |---|---|
 | [Installing, updating and removing](Installing) | Every step, how it updates itself, and what uninstalling puts back |
-| [Features](Features) | The menu bar readout, the popover, per-connection totals, Settings |
+| [Features](Features) | The menu bar readout, the popover, per-connection totals, the main window, Settings |
 | [Connections](Connections) | Which companies, countries and servers your apps talk to, and what the names mean |
 | [Usage History](Usage-History) | Looking back by day, week, month or year; sessions; CSV export |
 | [Speed test](Speed-Test) | What it measures, how it shows, and what it costs in data |
