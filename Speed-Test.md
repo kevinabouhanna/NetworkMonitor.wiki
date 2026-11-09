@@ -3,8 +3,8 @@
 English · [简体中文](Speed-Test-zh-Hans)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/48be356efb62d9d3039c6fc40d50ed67b95798cc/Resources/README/speed-test.png" width="320"
-       alt="The popover after a speed test: a dial with the download speed in its centre, 1.00 MB/s down and 2.10 MB/s up over Ethernet, using 60.0 MB; ping 40.7 ms, jitter 0.9 ms, ping while downloading and while uploading 40.6 ms; Back to Apps and Test Again buttons.">
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/4fe7eb5fbb532aaab06c41fec154095f7da951f0/Resources/README/speed-test.png" width="320"
+       alt="The popover’s Network view after a speed test, under Today, Week and Month and the four figures: a dial with the download speed in its centre, the download and upload speeds, the network, how much the test used and when, then ping, jitter, and ping while downloading and while uploading; Back and Test Again buttons.">
 </p>
 
 Click **Test Speed** in the popover's **Network** view, choose **Test Internet Speed** from
