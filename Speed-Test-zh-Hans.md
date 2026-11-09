@@ -3,7 +3,7 @@
 [English](Speed-Test) · 简体中文
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/6f2862123fdb6cfc76dbf8d897efdc791d64f9db/Resources/README/zh-Hans/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/9050dc869a05edb7e534f171826727110038f579/Resources/README/zh-Hans/speed-test.png" width="320"
        alt="网速测试完成后的弹出窗口：一个表盘，中央显示下载速度；通过以太网下载 2.00 MB/s、上传 3.63 MB/s，使用了 105.4 MB；延迟 40.6 ms，抖动 0.7 ms，下载时的延迟 40.4 ms，上传时的延迟 40.3 ms；“返回应用”和“再测一次”按钮。">
 </p>
 
@@ -39,7 +39,7 @@
 
 | 选项 | 不采用的原因 |
 |---|---|
-| Ookla 的 CLI | 需要另行安装，而且它的许可证不允许捆绑在 MIT 许可的应用中 |
+| Ookla 的 CLI | 需要另行安装，而且它的许可证不允许随应用捆绑 |
 | M-Lab NDT | 会把每个测试者的 IP 地址和结果作为开放数据公开 |
 | Cloudflare 的端点，或者我们自己的端点 | 意味着要维护一个测量引擎，而它还不如每台 Mac 上已有的那个 |
 | fast.com | 没有 API |

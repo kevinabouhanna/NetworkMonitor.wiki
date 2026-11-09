@@ -3,7 +3,7 @@
 English · [简体中文](Speed-Test-zh-Hans)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/6f2862123fdb6cfc76dbf8d897efdc791d64f9db/Resources/README/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/9050dc869a05edb7e534f171826727110038f579/Resources/README/speed-test.png" width="320"
        alt="The popover after a speed test: a dial with the download speed in its centre, 1.00 MB/s down and 2.10 MB/s up over Ethernet, using 60.0 MB; ping 40.7 ms, jitter 0.9 ms, ping while downloading and while uploading 40.6 ms; Back to Apps and Test Again buttons.">
 </p>
 
@@ -65,7 +65,7 @@ down:
 
 | Option | Why not |
 |---|---|
-| Ookla's CLI | needs installing, and its licence doesn't allow bundling in an MIT app |
+| Ookla's CLI | needs installing, and its licence doesn't allow bundling it with the app |
 | M-Lab NDT | publishes every tester's IP address and result as open data |
 | Cloudflare's endpoints, or our own | would mean owning a measurement engine worse than the one already on every Mac |
 | fast.com | no API |
