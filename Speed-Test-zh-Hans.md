@@ -3,7 +3,7 @@
 [English](Speed-Test) · 简体中文
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/2c5ed3ab9cc516f3b16ea354b71cb29bc9fa85e1/Resources/README/zh-Hans/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/ad766deaec6f1f9ccbed79ec8e2f3724010e2eb8/Resources/README/zh-Hans/speed-test.png" width="320"
        alt="网速测试完成后的弹出窗口：一个表盘，中央显示下载速度；通过以太网下载 2.00 MB/s、上传 3.63 MB/s，使用了 105.4 MB；延迟 40.6 ms，抖动 0.7 ms，下载时的延迟 40.4 ms，上传时的延迟 40.3 ms；“返回应用”和“再测一次”按钮。">
 </p>
 
