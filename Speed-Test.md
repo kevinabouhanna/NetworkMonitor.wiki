@@ -3,7 +3,7 @@
 English · [简体中文](Speed-Test-zh-Hans)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/005ec183b8d91ef87d184c8a7a79fc4b9e89fb7f/Resources/README/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/5165be13ccc89728b9be2ea7a877ded5a2388cb0/Resources/README/speed-test.png" width="320"
        alt="The popover’s Network view after a speed test, under Today, Week and Month and the four figures: a dial with the download speed in its centre, the download and upload speeds, the network, how much the test used and when, then ping, jitter, and ping while downloading and while uploading; Back and Test Again buttons.">
 </p>
 
@@ -39,7 +39,7 @@ test Apple ships with every Mac since Monterey, against Apple's nearest servers.
 - **The Network page** runs it in place, with the same dial and figures as the card.
 - **The menu bar**, always. While the test runs, the readout shows it in cyan, so its
   figures are never mistaken for the live rate, at exactly the readout's usual width. If
-  you've given the live rates colours close to cyan (Settings › Menu bar colors),
+  you've given the live rates colours close to cyan (Settings › Speed colors),
   the test uses pink, amber or violet instead, and Settings shows which.
   It holds the result for 8 seconds, then the live rates return. Start a test from the
   right-click menu and this is where you watch it.
