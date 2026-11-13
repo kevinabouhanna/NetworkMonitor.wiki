@@ -28,6 +28,7 @@ feature works, and why it was built that way.
 | [Architecture](Architecture) | How data flows (with a diagram), threads, the two measurement sources, files |
 | [Building, testing and releasing](Building-Testing-and-Releasing) | Make targets, signing and notarizing, the test harness, CI, launch arguments, the release and website workflow |
 | [Decisions](Decisions) | Principles, a dated decision log, and approaches that were turned down |
+| [The plan](Plan) | What comes next, in order: the phases, Now, Next and Later, and how the plan is kept on GitHub |
 | [Roadmap and known limits](Roadmap) | What the Developer ID made possible, and what's done; ideas; known limits |
 
 Start with [Architecture](Architecture) and [Decisions](Decisions) before changing

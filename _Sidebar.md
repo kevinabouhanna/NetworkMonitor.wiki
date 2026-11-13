@@ -17,6 +17,7 @@
 - [Architecture](Architecture)
 - [Building, testing and releasing](Building-Testing-and-Releasing)
 - [Decisions](Decisions)
+- [The plan](Plan)
 - [Roadmap and known limits](Roadmap)
 
 **[简体中文](Home-zh-Hans)**
@@ -38,4 +39,5 @@
 - [Architecture](Architecture)
 - [Building, testing and releasing](Building-Testing-and-Releasing)
 - [Decisions](Decisions)
+- [The plan](Plan)
 - [Roadmap and known limits](Roadmap)
