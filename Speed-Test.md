@@ -3,12 +3,12 @@
 English · [简体中文](Speed-Test-zh-Hans)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/73690c72db8e2c81cc5820755ca901b3ca074482/Resources/README/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/e0e8cb406b6bcf0539996f7f0a9e5887ce0cdb2f/Resources/README/speed-test.png" width="320"
        alt="The popover’s Network view after a speed test, under Today, Week and Month and the four figures: a dial with the download speed in its centre, the download and upload speeds, the network, how much the test used and when, then ping, jitter, and ping while downloading and while uploading; Back and Test Again buttons.">
 </p>
 
 Click **Test Speed** in the popover's **Live** view (in **Network** while Live is hidden), choose **Test Internet Speed** from
-the right-click menu, or click **Test Now** on the **Network** page of the main window. It
+the right-click menu, or click **Test Now** on the **Live** page of the main window (⌘L). It
 tests the connection you're on. NetworkMonitor runs `networkQuality`, the speed
 test Apple ships with every Mac since Monterey, against Apple's nearest servers.
 
@@ -61,7 +61,7 @@ A test uses real data, typically **50–500 MB**, more on a very fast line. So:
 ## How it's built
 
 **The engine** is `/usr/bin/networkQuality`. If a Mac doesn't have it, the speed test is
-left out of the popover, the Network page and the menu. Other engines were considered and turned
+left out of the popover, the Live page and the menu. Other engines were considered and turned
 down:
 
 | Option | Why not |
