@@ -3,8 +3,8 @@
 [English](Speed-Test) · 简体中文
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/596fb984b2354f5b6ed145c5f714e93de479791f/Resources/README/zh-Hans/speed-test.png" width="320"
-       alt="网速测试完成后弹出窗口中的“网络”视图，上方是“今天”、“周”、“月”和四个数字：中央显示下载速度的表盘，下载和上传速度、网络、测试用了多少流量以及测试时间，然后是延迟、抖动、下载时的延迟和上传时的延迟；“返回”和“再测一次”按钮。">
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/b9c0d4674971d8ed782b6c6b4b1faacbb10bd5fd/Resources/README/zh-Hans/speed-test.png" width="320"
+       alt="网速测试完成后弹出窗口中的“实时”视图，上方是以绿色突出显示的“实时”一行和四个数字：中央显示下载速度的表盘，下载和上传速度、网络、测试用了多少流量以及测试时间，然后是延迟、抖动、下载时的延迟和上传时的延迟；“返回”和“再测一次”按钮。">
 </p>
 
 点按弹出窗口“实时”视图中的 <strong>测试网速</strong>（隐藏“实时”时在“网络”视图中），从右键菜单中选择 <strong>测试网速</strong>，或者点按主窗口 <strong>实时</strong> 页面（⌘L）上的 <strong>立即测试</strong>。它测试的是你正在使用的连接。NetworkMonitor 会运行 `networkQuality`，这是 Apple 自 Monterey 起随每台 Mac 附带的网速测试工具，测试对象是离你最近的 Apple 服务器。
