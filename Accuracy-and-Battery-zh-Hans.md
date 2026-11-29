@@ -28,6 +28,8 @@
 
 有些 UDP 应用通过同一个套接字与多个对端通信，因此 `nettop` 可能不显示对端地址（[#753](https://github.com/kevinabouhanna/NetworkMonitor/issues/753)）。启用[辅助程序](Hotspot-Mode-zh-Hans#辅助程序)后，即使同一个套接字也访问互联网，NetworkMonitor 也会排除已确认留在你自己网络中的流量。无法分类的流量仍会计入，这类流量刚开始的片刻也会计入。
 
+没有辅助程序时，这些流量全部计为互联网流量。所以当前总量中一旦有至少 1 MB 这类流量因为缺少辅助程序而没能排除，弹出窗口就会在总量下方显示 <strong>总量可能包含你自己网络中的流量</strong>，并附有 <strong>允许辅助程序</strong> 按钮（[#848](https://github.com/kevinabouhanna/NetworkMonitor/issues/848)）。这些流量不一定都在你自己的网络中，因为通话也可能以同样的方式访问互联网，所以说“可能”。辅助程序打开后，这行提示就会消失（之前已计入的部分仍留在该总量中）；总量重新开始统计或换到另一个网络时，它也重新开始。热点模式关闭时，“网络”页面也会在单独的部分中提供辅助程序（[辅助程序](Hotspot-Mode-zh-Hans#辅助程序)）。
+
 ## 经过代理或 VPN 的流量
 
 Clash Verge（Mihomo）、sing-box 等代理，无论是在 TUN 模式下，还是被设为系统代理，都会承载所有应用的流量，VPN 也是如此。这时 macOS 在互联网上只看到一个应用，也就是代理，并且只会显示它（[#356](https://github.com/kevinabouhanna/NetworkMonitor/issues/356)）。
@@ -49,6 +51,8 @@ NetworkMonitor 会尽可能降低采样频率，但从不少算。两个数据�
 | <strong>接通电源</strong> | 每 0.5 秒 | 每 1 秒 | 计数器每 5 秒 |
 | <strong>使用电池</strong> | 每 1 秒 | 每 3 秒 | 计数器每 10 秒 |
 | <strong>低电量模式</strong>，无论是否接通电源 | 每 2 秒 | 每 10 秒 | 计数器每 15 秒 |
+
+<strong>设置 › 网速刷新间隔</strong> 设为秒数时（[#808](https://github.com/kevinabouhanna/NetworkMonitor/issues/808)），读数在每种模式下都改为按这个间隔更新，每个数值都是这段时间内的平均值；表中其余各项不变。
 
 “没有人能看到菜单栏”是指显示器处于睡眠状态、屏幕已锁定，或者另一个用户的会话在前台。这时读数完全不绘制，一旦有人能看到，就会立即更新到最新。
 

@@ -54,6 +54,15 @@ leaves out the traffic it confirmed stayed on your own network, even if the same
 uses the internet. Traffic it can't classify still counts, and so do the first moments after
 such traffic begins.
 
+Without the helper, all of it counts as internet. So once at least 1 MB of such traffic in the
+current total went uncounted for want of the helper, the popover says under the total
+**The total may include your own network**, with an **Allow Helper** button ([#848](https://github.com/kevinabouhanna/NetworkMonitor/issues/848)). Not all of
+it need be your own network's, since a call can reach the internet the same way, hence *may*.
+The line goes once the helper is on (what was counted before stays in that total), and starts
+again with the total or on another network. With Hotspot mode off,
+the Network page offers the helper too, in a section of its own
+([the helper](Hotspot-Mode#the-helper)).
+
 ## Through a proxy or a VPN
 
 A proxy such as Clash Verge (Mihomo) or sing-box, in its TUN mode or set as the system's
@@ -90,6 +99,10 @@ says which mode is in force.
 | **Plugged in** | every 0.5 s | every 1 s | counters every 5 s |
 | **On battery** | every 1 s | every 3 s | counters every 10 s |
 | **Low Power Mode**, plugged in or not | every 2 s | every 10 s | counters every 15 s |
+
+With **Settings › Refresh speeds every** set to a number of seconds ([#808](https://github.com/kevinabouhanna/NetworkMonitor/issues/808)), the readout
+updates at that interval instead, in every mode, and each figure is the average over it;
+the rest of the table stays as it is.
 
 "Nobody can see the menu bar" means the display is asleep, the screen is locked, or another
 user's session is in front. Then the readout isn't drawn at all, and it catches up the moment
