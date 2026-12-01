@@ -3,7 +3,7 @@
 English · [简体中文](Speed-Test-zh-Hans)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/f800d4cd830f2f0fef0e67f09af9fecafe5bb1b9/Resources/README/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/a3e600df6e02680da5a138f19871c0d21854d68e/Resources/README/speed-test.png" width="320"
        alt="The popover’s Live view after a speed test, under the Live line, highlighted in green, and the four figures: a dial with the download speed in its centre, the download and upload speeds, the network, how much the test used and when, then ping, jitter, and ping while downloading and while uploading; Back and Test Again buttons.">
 </p>
 
@@ -52,7 +52,7 @@ A test uses real data, typically **50–500 MB**, more on a very fast line. So:
 
 - **On a metered connection it asks first**, and shows what the last test on this
   connection used. Nothing is spent until you click **Run Anyway**.
-- Its traffic shows in the app list as **Speed test**, under Network Monitor, and
+- Its traffic shows in the app list as **Speed test**, under NetworkMonitor, and
   counts toward your total and Usage History, because those bytes really crossed the
   connection.
 - **Changing network mid-test ends it**; a test spanning two networks measures

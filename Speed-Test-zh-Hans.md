@@ -3,7 +3,7 @@
 [English](Speed-Test) · 简体中文
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/f800d4cd830f2f0fef0e67f09af9fecafe5bb1b9/Resources/README/zh-Hans/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/a3e600df6e02680da5a138f19871c0d21854d68e/Resources/README/zh-Hans/speed-test.png" width="320"
        alt="网速测试完成后弹出窗口中的“实时”视图，上方是以绿色突出显示的“实时”一行和四个数字：中央显示下载速度的表盘，下载和上传速度、网络、测试用了多少流量以及测试时间，然后是延迟、抖动、下载时的延迟和上传时的延迟；“返回”和“再测一次”按钮。">
 </p>
 
@@ -31,7 +31,7 @@
 测试会消耗真实的流量，通常为 <strong>50–500 MB</strong>，网速很快时会更多。因此：
 
 - <strong>在按流量计费的连接上，它会先询问你</strong>，并显示上次在这个连接上测试用了多少流量。在你点按 <strong>仍然测试</strong> 之前，不会消耗任何流量。
-- 它的流量在应用列表中显示为 <strong>网速测试</strong>，位于 Network Monitor 之下，并计入你的累计值和流量历史，因为这些字节确实通过了这个连接。
+- 它的流量在应用列表中显示为 <strong>网速测试</strong>，位于 NetworkMonitor 之下，并计入你的累计值和流量历史，因为这些字节确实通过了这个连接。
 - <strong>测试中途切换网络会结束测试</strong>；跨越两个网络的测试哪个网络都测不准。上一次的结果也会被清除，因为它描述的是你离开的那个网络。
 
 ## 实现方式
