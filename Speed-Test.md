@@ -3,7 +3,7 @@
 English · [简体中文](Speed-Test-zh-Hans)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/75172ece150425a877efb1254dca91cdf61d1969/Resources/README/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/b0bd544de19656bc63002a4646721a18fe5c2f3f/Resources/README/speed-test.png" width="320"
        alt="The popover’s Live view after a speed test, under the Live line, highlighted in green, and the four figures: a dial with the download speed in its centre, the download and upload speeds, the network, how much the test used and when, then ping, jitter, and ping while downloading and while uploading; Back and Test Again buttons.">
 </p>
 
@@ -25,8 +25,8 @@ test Apple ships with every Mac since Monterey, against Apple's nearest servers.
   connection. If one moved at least 1 MB, and at least 5% as much as the test did,
   the result names it and warns that the figures may read low. Otherwise, if ping
   rises by 100 ms or more under load, it says calls may lag during big downloads.
-- **Mbps or MB/s**, the same choice as the menu bar (**Settings › Show speeds
-  in**). Mbps matches how your line is sold; MB/s matches the data totals.
+- **Mbps or MB/s**, the same choice as the menu bar (**Settings ›
+  Appearance**, Live speed: **Show speeds in**). Mbps matches how your line is sold; MB/s matches the data totals.
 
 ## Where it shows
 
@@ -39,7 +39,7 @@ test Apple ships with every Mac since Monterey, against Apple's nearest servers.
 - **The Network page** runs it in place, with the same dial and figures as the card.
 - **The menu bar**, always. While the test runs, the readout shows it in cyan, so its
   figures are never mistaken for the live rate, at exactly the readout's usual width. If
-  you've given the live rates colours close to cyan (Settings › Speed colors),
+  you've given the live rates colours close to cyan (Settings › Appearance, Live speed: Speed colors),
   the test uses pink, amber or violet instead, and Settings shows which.
   It holds the result for 8 seconds, then the live rates return. Start a test from the
   right-click menu and this is where you watch it.
