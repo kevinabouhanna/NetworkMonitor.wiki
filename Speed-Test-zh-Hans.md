@@ -3,7 +3,7 @@
 [English](Speed-Test) · 简体中文
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/4e6105f945d5241e7d2dca2323e9c30ed9425a77/Resources/README/zh-Hans/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/f9ec3523b73bc0f4ec27992bde67b8cf04ca8f4b/Resources/README/zh-Hans/speed-test.png" width="320"
        alt="网速测试完成后弹出窗口中的“实时”视图，上方是以绿色突出显示的“实时”一行和四个数字：中央显示下载速度的表盘，下载和上传速度、网络、测试用了多少流量以及测试时间，然后是延迟、抖动、下载时的延迟和上传时的延迟；“返回”和“再测一次”按钮。">
 </p>
 
