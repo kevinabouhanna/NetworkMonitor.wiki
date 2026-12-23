@@ -3,7 +3,7 @@
 English · [简体中文](Speed-Test-zh-Hans)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/0c08cd66b5a44b79955f8fa125b33afa3c46054f/Resources/README/speed-test.png" width="320"
+  <img src="https://raw.githubusercontent.com/kevinabouhanna/NetworkMonitor/1db590f0f8dc6b8f0a0891e2edd28a2386f76841/Resources/README/speed-test.png" width="320"
        alt="The popover’s Live view after a speed test, under the Live line, highlighted in green, and the four figures: a dial with the download speed in its centre, the download and upload speeds, the network, how much the test used and when, then ping, jitter, and ping while downloading and while uploading; Back and Test Again buttons.">
 </p>
 
