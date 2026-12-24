@@ -3,7 +3,8 @@
 English · [简体中文](Privacy-zh-Hans)
 
 NetworkMonitor measures how much data moves, never what it is. Nothing it learns
-leaves your Mac.
+leaves your Mac. What you don't use, you can [turn off](Features#turning-a-feature-off): it
+then records and downloads nothing for it ([#1045](https://github.com/kevinabouhanna/NetworkMonitor/issues/1045)).
 
 ## What it reads
 
