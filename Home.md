@@ -14,6 +14,7 @@ feature works, and why it was built that way.
 | [Installing, updating and removing](Installing) | Every step, how it updates itself, and what uninstalling puts back |
 | [Features](Features) | The menu bar readout, the popover, per-connection totals, the main window, Settings |
 | [Connections](Connections) | Which companies, countries and servers your apps talk to, and what the names mean |
+| [Devices](Devices) | What every device at home looks up and what was blocked, from a home server |
 | [Usage History](Usage-History) | Looking back by day, week, month or year; sessions; CSV export |
 | [Speed test](Speed-Test) | What it measures, how it shows, and what it costs in data |
 | [Hotspot mode](Hotspot-Mode) | What counts as a hotspot, what it pauses, the helper, Low Data Mode |
